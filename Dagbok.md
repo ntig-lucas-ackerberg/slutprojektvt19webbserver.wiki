@@ -1,3 +1,11 @@
+## 2019-04-04
+### Vad har jag gjort idag?
+Försökte arbeta via en annan dator aka en tegelsten som ej funkade så bra samt att gemsen som jag behövde gick inte att införskaffa så jag har kollat runt på stackoverflow hela lektionen för att försöka lösa problemet.
+### Vad har du lärt dig/vad va svårt?
+Tegelstenar är jobbiga och behöver ha linux på sig
+### Vad ska du göra nästa gång?
+Förhoppningsvis ha en fungerande arbetsstation så jag kan arbeta
+
 ## 2019-03-28
 ### Vad har jag gjort idag?
 Försökte lägga till posts samt comments och bilder allt i samma veva 
