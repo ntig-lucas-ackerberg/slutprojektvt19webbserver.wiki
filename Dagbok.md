@@ -1,8 +1,16 @@
+## 2019-04-11
+### Vad har jag gjort idag?
+Javascript. css och jag har fixat min långa query som kruxade sig för mig. Då kunde jag fortsätta med projektet
+### Vad har du lärt dig/vad va svårt?
+Write changes i SQL
+### Vad ska du göra nästa gång?
+Fixa kommentarer helt.
+
 ## 2019-04-04
 ### Vad har jag gjort idag?
 Försökte arbeta via en annan dator aka en tegelsten som ej funkade så bra samt att gemsen som jag behövde gick inte att införskaffa så jag har kollat runt på stackoverflow hela lektionen för att försöka lösa problemet.
 ### Vad har du lärt dig/vad va svårt?
-Tegelstenar är jobbiga och behöver ha linux på sig
+Tegelstenar är jobbiga och behöver ha linux på sig för att windows tar upp massa kraft
 ### Vad ska du göra nästa gång?
 Förhoppningsvis ha en fungerande arbetsstation så jag kan arbeta
 
