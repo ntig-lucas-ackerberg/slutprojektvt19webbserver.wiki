@@ -1,3 +1,11 @@
+## 2019-04-12
+### Vad har jag gjort idag?
+Ändrade på mitt javascript med hjälp av Davids magiska kod som jag fick försöka förstå mig på. Har även fixat två mer routes där jag kan ta bort posts och lägga till kommentarer.
+### Vad har du lärt dig/vad va svårt?
+Javascript är inte helt enkelt
+### Vad ska du göra nästa gång?
+Fixa kommentarer helt och hållet så jag kan se dem på sidan.
+
 ## 2019-04-11
 ### Vad har jag gjort idag?
 Javascript. css och jag har fixat min långa query som kruxade sig för mig. Då kunde jag fortsätta med projektet
