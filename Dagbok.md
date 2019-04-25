@@ -1,3 +1,11 @@
+## 2019-04-25
+### Vad har jag gjort idag?
+Har försökt göra klart funktionen hur jag ska uppdatera min posts men har fastnat, få ta upp detta med david på stufan så han kan cure my stupidness<3
+### Vad har du lärt dig/vad va svårt?
+Har gjort någon skev sql line antagligen som jag verkligen inte kan hitta så får försöka lösa detta mindre problemet så snabbt som möjligt så jag kan fortsätta med kommentarerna på postsen samt ett follow system för att få många till många relation.
+### Vad ska du göra nästa gång?
+Fixa kommentarer samt posts helt och hållet så jag kan se dem på sidan.
+
 ## 2019-04-12
 ### Vad har jag gjort idag?
 Ändrade på mitt javascript med hjälp av Davids magiska kod som jag fick försöka förstå mig på. Har även fixat två mer routes där jag kan ta bort posts och lägga till kommentarer.
