@@ -1,3 +1,11 @@
+## 2019-04-26/27
+### Vad har jag gjort idag?
+Har ändrat min databas eftersom att jag behövde en kolumn i comments table;t får att länka ihop comments med sammanhängande post. La även till routes för att lika posts och comments så man kan ändra likecountern för dessa posts. 
+### Vad har du lärt dig/vad va svårt?
+Har stött på ett problem. Varje post kan inte ha flera comments utan om det finns flera comments på en post så gör det en ny post med samma innehåll i ovanstående post bara att det är en ny comment istället. Varje kommentar får då en egen post vilket inte är helt rätt.
+### Vad ska du göra nästa gång?
+Ska lösa detta problemet samt försöka lägga till bilder in i applikationen. Sean ska jag jobba på säkerheten och CMS så att min kod är strukturerad rätt.
+
 ## 2019-04-25
 ### Vad har jag gjort idag?
 Har försökt göra klart funktionen hur jag ska uppdatera min posts men har fastnat, få ta upp detta med david på stufan så han kan cure my stupidness<3
