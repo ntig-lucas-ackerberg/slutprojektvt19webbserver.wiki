@@ -1,5 +1,13 @@
 ## 2019-04-26/27
 ### Vad har jag gjort idag?
+Försökt mig på problemet med post utan comments samt lite validering
+### Vad har du lärt dig/vad va svårt?
+Har fått en lösning på hur jag skall lösa problemet med posts utan kommentarer. Skall göra 2 olika querys där man har 2 olika variabler till slim filen.
+### Vad ska du göra nästa gång?
+Lösa problemet helt, fixa CMS och validering. Finslipa på indenteringen för jag vet själv att den är konstig ibland.
+
+## 2019-04-26/27
+### Vad har jag gjort idag?
 Har ändrat min databas eftersom att jag behövde en kolumn i comments table;t får att länka ihop comments med sammanhängande post. La även till routes för att lika posts och comments så man kan ändra likecountern för dessa posts. 
 ### Vad har du lärt dig/vad va svårt?
 Har stött på ett problem. Varje post kan inte ha flera comments utan om det finns flera comments på en post så gör det en ny post med samma innehåll i ovanstående post bara att det är en ny comment istället. Varje kommentar får då en egen post vilket inte är helt rätt.
