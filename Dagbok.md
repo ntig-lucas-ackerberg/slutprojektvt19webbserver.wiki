@@ -1,3 +1,11 @@
+## 2019-05-09
+### Vad har jag gjort idag?
+Dokumentering
+### Vad har du lärt dig/vad va svårt?
+Skaffat git, lärt mig hur jag skall dokumentera projektet samt en repetion om CMS
+### Vad ska du göra nästa gång?
+Dokumentera klart om jag har gjort rätt dvs och fixa min validering helt.
+
 ## 2019-04-26/27
 ### Vad har jag gjort idag?
 Försökt mig på problemet med post utan comments samt lite validering
